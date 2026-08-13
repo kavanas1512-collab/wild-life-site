@@ -1,0 +1,216 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+    scroll-behavior:smooth;
+}
+body{
+    background:#f8f6f1;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#3b2314;
+    color:#fff;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+header h1{
+    color:#ffd166;
+    font-size:32px;
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:22px;
+    font-weight:bold;
+    transition:.3s;
+}
+nav a:hover{color:#ffd166;}
+
+#home{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://img.freepik.com/premium-photo/restaurant-interior-with-plants_863013-36267.jpg") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+#home article{
+    background:rgba(0,0,0,.45);
+    padding:40px;
+    border-radius:12px;
+    color:#fff;
+}
+#home h2{
+    color:#ffd166;
+    font-size:52px;
+    margin-bottom:15px;
+}
+#home p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+#home button{
+    background:#d4a017;
+    color:#fff;
+    border:none;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+#home button:hover{
+    background:#b8860b;
+    transform:scale(1.05);
+}
+
+section{padding:60px 8%;}
+section h2{
+    text-align:center;
+    color:#5a381e;
+    font-size:38px;
+    margin-bottom:35px;
+}
+
+#menu{background:#fcfaf5;}
+#menu h3{
+    color:#5a381e;
+    margin:30px 0 20px;
+}
+.menu-row{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+.menu-item{
+    width:220px;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 18px rgba(0,0,0,.12);
+    transition:.3s;
+    text-align:center;
+}
+.menu-item:hover{
+    transform:translateY(-8px);
+}
+.menu-item img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+.menu-item h4{
+    color:#5a381e;
+    margin:12px;
+}
+.menu-item p{
+    color:#198754;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.chef{text-align:center;}
+.chef img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #5a381e;
+}
+.chef h3{margin-top:15px;color:#5a381e;}
+
+#gallery{background:#f7f4ee;}
+#gallery article{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+.dish{
+    width:220px;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 18px rgba(0,0,0,.12);
+    transition:.3s;
+}
+.dish:hover{transform:scale(1.05);}
+.dish img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+}
+.dish h3{
+    padding:12px;
+    text-align:center;
+    color:#5a381e;
+}
+
+#reviews article div{
+    background:#fff;
+    padding:18px;
+    margin:15px auto;
+    border-left:5px solid #d4a017;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,.1);
+}
+
+#contact{
+    background:#f3efe6;
+    text-align:center;
+}
+#contact p{
+    margin:8px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#3b2314;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+}
+footer h3{
+    color:#ffd166;
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+header{
+    flex-direction:column;
+    padding:20px;
+}
+nav{
+    margin-top:15px;
+}
+nav a{
+    display:block;
+    margin:10px 0;
+}
+#home h2{
+    font-size:36px;
+}
+#home p{
+    font-size:16px;
+}
+.menu-item,.dish{
+    width:100%;
+}
+.menu-row,#gallery article{
+    flex-direction:column;
+    align-items:center;
+}
+}    
